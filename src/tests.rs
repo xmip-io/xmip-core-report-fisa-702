@@ -14,7 +14,8 @@ fn it_names_each_requirement_once_cites_it_and_judges_nothing() {
 
 #[test]
 fn it_probes_the_four_exposures_and_the_wire_each_cited_in_the_code() {
-    let probed = Composed::of(LOCATIONS).probed_with(Box::new(Fisa702));
+    let composed = Composed::of(LOCATIONS);
+    let probed = composed.probed_with(&Fisa702);
     assert!(probed.title().contains("§ 1881a"), "{}", probed.title());
     assert!(
         probed

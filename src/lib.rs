@@ -31,6 +31,7 @@ use report::{Regulation, Requirement};
 use report_exposure::{Exposure, Reach};
 
 /// Section 702 of FISA.
+#[derive(Clone, Copy, Debug)]
 pub struct Fisa702;
 
 const REQUIREMENTS: &[&dyn Requirement] = &[
